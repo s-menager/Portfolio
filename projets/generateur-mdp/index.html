@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../../assets/vendor/bootstrap-icons/bootstrap-icons.css">
+    <title>Générateur de mot de passe</title>
+    <link rel="stylesheet" href="style-retro.css" />
+  </head>
+  <body>
+
+    <a class="retour" href="../../index.html#portfolio">Retour au portfolio</a>
+    <header>
+      <h2><i class="bi bi-shield-lock-fill"></i> SecurePass</h2>
+      <p>Générez des mots de passe forts et sécurisés en un clic</p>
+    </header>
+    
+    <div class="container">
+      <h1>Générateur de mot de passe</h1>
+
+      <div class="password-box">
+        <input type="text" id="password-output" readonly placeholder="Ton mot de passe apparaîtra ici"/>
+        <button id="btn-copier">Copier</button>
+      </div>
+
+      <div class="longueur-box">
+        <label for="longueur">Longueur : <span id="valeur-longueur">12</span></label>
+        <input type="range" id="longueur" min="8" max="32" value="12"/>
+      </div>
+
+      <div class="options-box">
+        <label><input type="checkbox" id="majuscules" checked /> Majuscules (A-Z)</label>
+        <label><input type="checkbox" id="minuscules" checked /> Minuscules (a-z)</label>
+        <label><input type="checkbox" id="chiffres" checked /> Chiffres (0-9)</label>
+        <label><input type="checkbox" id="symboles" /> Symboles (!@#$)</label>
+      </div>
+
+      <div class="force-box">
+        <span>Force : </span>
+        <span id="force-texte">—</span>
+      </div>
+      
+      <button id="btn-generer">Générer un mot de passe</button>
+    </div>
+
+    <section class="conseils">
+      <h3>Conseils de sécurité</h3>
+      <ul>
+        <li><i class="bi bi-lock-fill"></i> Utilisez un mot de passe différent pour chaque site</li>
+        <li><i class="bi bi-rulers"></i> Un bon mot de passe fait au moins 12 caractères</li>
+        <li><i class="bi bi-fonts"></i> Mélangez majuscules, minuscules, chiffres et symboles</li>
+        <li><i class="bi bi-x-circle-fill"></i> N'utilisez jamais votre prénom, date de naissance ou "123456"</li>
+      </ul>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
