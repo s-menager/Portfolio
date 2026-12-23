@@ -1,4 +1,4 @@
-# Portfolio de Solenn Ménager
+# Portfolio
 
 Mon portfolio, au style d'un bureau d'ordinateur rétro : **https://menagersolenn.fr**
 
